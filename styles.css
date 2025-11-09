@@ -1,0 +1,605 @@
+/* ==============================
+   General
+============================== */
+html {
+    scroll-behavior: smooth;
+}
+
+html, body {
+    margin: 0;
+    padding: 0;
+    width: 100%; 
+    overflow-x: hidden; 
+    font-family: Helvetica, sans-serif;
+}
+
+/* ==============================
+   Container
+============================== */
+.container1 {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    background-image: url('few.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    overflow: hidden;
+}
+
+.container1::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.5); /* ปรับความมืดของ background */
+    z-index: 1;
+}
+
+/* ==============================
+   Navbar
+============================== */
+.navbar {
+    display: flex;
+    justify-content: space-between; 
+    align-items: center; 
+    height: 60px;
+    width: 100%;
+    background-color: rgb(0, 0, 0);
+    position: fixed;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    margin-left: 30px;
+    font-size: 20px;
+    animation: slideInFromLeft 1s ease-out forwards;
+    background-color: #ffffff;
+    -webkit-background-clip: text;
+    background-clip: text; 
+    color: transparent;
+}
+
+.navbarlink {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+    margin: 0 80px 0 0;
+    height: 50px;
+    justify-content: center; 
+    align-items: center;
+    animation: slideInFromTop 1s ease-out forwards;
+}
+
+.navbarlink a {
+    text-decoration: none;
+    color: rgb(255, 255, 255);  
+    font-size: 18px;
+    padding: 5px 10px;
+    position: relative;  
+}
+
+.navbarlink a i {
+    margin-right: 10px; 
+    font-size: 20px; 
+    background-color: #ffffff;
+    -webkit-background-clip: text; 
+    background-clip: text; 
+    color: transparent; 
+}
+
+.navbarlink a::after {
+    content: '';  
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 2px;  
+    background-color: #ffffff;  
+    transform: scaleX(0);  
+    transform-origin: bottom right;
+    transition: transform 0.3s ease;  
+}
+
+.navbarlink a:hover::after {
+    transform: scaleX(1);  
+    transform-origin: bottom left;
+}
+
+/* ==============================
+   Main Section
+============================== */
+.main {
+    padding-top: 250px;
+    height: 100vh;
+    display: flex;
+}
+
+.me {
+    width: 100%;
+    height: calc(100vh - 60px);
+}
+
+.mee {
+    width: 60%;
+    height: 80%;
+    margin-top: 90px;
+    margin-left: 100px;
+    animation: slideInFromLeft 1s ease-out forwards;
+    position: relative;
+    z-index: 2;
+}
+
+/* ==============================
+   Text & Animation
+============================== */
+.hi {
+    font-size: 80px;
+    color: #fff;
+}
+
+.wara {
+    font-size: 60px;
+    overflow: hidden; 
+    white-space: nowrap; 
+    width: 0; 
+    border-right: 3px solid rgb(252, 252, 252); 
+    animation: typing 5s steps(30) infinite; 
+    background-color: #ffffff;
+    -webkit-background-clip: text; 
+    background-clip: text; 
+    color: transparent; 
+}
+
+.dev {
+    color: #fff;
+    font-size: 40px;
+}
+
+
+
+/* ==============================
+   Keyframes
+============================== */
+@keyframes typing {
+    0% {
+        width: 0;
+    }
+    50% {
+        width: 80%; 
+    }
+    100% {
+        width: 0;
+    }
+}
+
+.container2 {
+    position: relative;
+    width: 100%;
+    height: 75vh;
+    display: flex;
+    background-color: black;
+   overflow: hidden;
+    
+}
+
+.box1{
+     width: 40%;
+    height: 98%;
+    border-right: 1px solid rgb(255, 255, 255);
+    display: flex;           
+    justify-content: center; 
+    align-items: center;  
+    
+    
+}
+
+.box2{
+  width: 60%;
+   height: 100%;
+}
+
+.photo {
+    width: 400px;
+    height: 500px;
+    box-shadow: 0 20px 40px rgba(43, 43, 43, 0.4); /* เงารอบ ๆ ให้ดูลอย */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+
+@keyframes float {
+    0% { transform: translateY(0); }
+    50% { transform: translateY(-15px); }
+    100% { transform: translateY(0); }
+}
+
+.photo {
+    animation: float 3s ease-in-out infinite;
+}
+
+
+.img2 {
+    width: 100%; 
+    height: 100%;  
+    object-fit: cover;  
+   
+   
+}
+
+.text1{
+    width: 90%;
+    height: 20%;
+    color: #fff;
+    font-family: Helvetica, sans-serif;
+    font-size: 80px;
+    display: flex;
+    align-items: center;
+    margin-left:70px ;
+}
+    
+
+.text2{
+    width: 90%;
+    height: 70%;
+    color: #fff;
+    font-family: Helvetica, sans-serif;
+    display:block;
+    margin-left:70px ;
+    margin-top: 20px;
+}
+
+.text21{
+    width: 100%;
+    height: 30%;
+   font-size: 30px;
+    text-indent: 50px; 
+    line-height: 1.2; 
+}
+
+
+.text22{
+      width: 100%;
+    height: 30%;
+   font-size: 25px;
+    line-height: 1.2;  /* เพิ่มระยะบรรทัดให้สบายตา */
+}
+
+.text23 {
+    width: 100%;
+    height: 40%;
+    border-top: 1px solid rgb(255, 255, 255);
+    margin-top: 120px;
+}
+
+.card {
+  display: flex;
+  height: 120px;
+  width: 480px;
+  
+}
+
+.card svg {
+  position: absolute;
+  display: flex;
+  width: 60%;
+  height: 100%;
+  font-size: 24px;
+  font-weight: 700;
+  opacity: 1;
+  transition: opacity 0.25s;
+  z-index: 2;
+  cursor: pointer;
+}
+
+.card .social-link1,.card .social-link2,.card .social-link3,.card .social-link4 {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 25%;
+  color: whitesmoke;
+  font-size: 24px;
+  text-decoration: none;
+  transition: 0.25s;
+  border-radius: 50px;
+}
+
+.card svg {
+  transform: scale(1);
+}
+
+.card .social-link1:hover {
+  background: #f09433;
+  background: -moz-linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+  background: -webkit-linear-gradient(45deg, #f09433 0%,#e6683c 25%,#dc2743 50%,#cc2366 75%,#bc1888 100%);
+  background: linear-gradient(45deg, #f09433 0%,#e6683c 25%,#dc2743 50%,#cc2366 75%,#bc1888 100%);
+  filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#f09433', endColorstr='#bc1888',GradientType=1 );
+  animation: bounce_613 0.4s linear;
+}
+
+.card .social-link2:hover {
+  background-color: #00ccff;
+  animation: bounce_613 0.4s linear;
+}
+
+.card .social-link3:hover {
+  background-color: #5865f2;
+  animation: bounce_613 0.4s linear;
+}
+
+.card .social-link4:hover {
+  background-color: #12a50b;
+  animation: bounce_613 0.4s linear;
+}
+
+@keyframes bounce_613 {
+  40% {
+    transform: scale(1.4);
+  }
+
+  60% {
+    transform: scale(0.8);
+  }
+
+  80% {
+    transform: scale(1.2);
+  }
+
+  100% {
+    transform: scale(1);
+  }
+}
+
+.container3 {
+  position: relative; /* เพื่อให้ ::before อยู่ในกรอบนี้ */
+  width: 100%;
+  height: 90vh;
+  display: flex;
+  overflow: hidden;
+  background-image: url('ck.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* ชั้น overlay สำหรับความมืด */
+.container3::before {
+  content: ""; /* ✅ สำคัญมาก ต้องใส่เพื่อให้ pseudo-element แสดงผล */
+  position: absolute;
+  inset: 0; /* เท่ากับ top: 0; right: 0; bottom: 0; left: 0 */
+  background-color: rgba(0, 0, 0, 0.7); /* ปรับค่าความเข้มของความมืดได้ */
+  z-index: 1;
+}
+
+/* เนื้อหาภายในให้แสดงอยู่เหนือ overlay */
+.container3 > * {
+  position: relative;
+  z-index: 2;
+}
+
+
+
+.content1{
+
+    width: 100%;
+    height: 90vh;
+    display: flex;
+}
+
+.row{
+
+ width: 60%; 
+ height: 90vh;
+}
+
+.box{
+
+
+    width: 100%; 
+    height: 30vh;
+    display: flex;
+    align-items: center;
+   margin-left: 130px;
+
+}
+
+.box4{
+
+    height: 90vh;
+    width:  40%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.A{
+
+    height: 200px;
+    width:  200px;
+    margin-top: 25px;
+    margin-left: 25px;
+    border-radius: 50%;
+}
+
+.B{
+    
+    height: 80%;
+    width:  60%;
+     margin-top: 25px;
+     margin-left: 25px;
+    
+}
+
+.scroll-container {
+  width: 50%;
+  height: 95%;
+  overflow: hidden;
+  position: relative;
+}
+
+.scroll-content {
+  display: flex;
+  flex-direction: column;
+  animation: scroll-vertical 10s linear infinite;
+}
+
+.item {
+  height: 400px;
+  margin: 22px 0;
+  background-color: #4caf50;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  filter: brightness(70%);
+}
+
+@keyframes scroll-vertical {
+  0% {
+    transform: translateY(0);
+  }
+  100% {
+    transform: translateY(-50%);
+  }
+}
+
+.img1{
+    width: 100%; 
+    height: 100%;  
+    object-fit: cover; 
+    border-radius: 50%;
+}
+
+p{
+    color: #fff;
+    font-size: 30px;
+}
+
+.container4{
+     width: 100%; 
+    height: 15vh; 
+    border-top: 1px solid white;
+    overflow: hidden;
+    background-color: black;
+    font-size: 50px;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.container5{
+     width: 100%; 
+    height: 150vh; 
+    overflow: hidden;
+    background-color: black;
+}
+
+.imgport {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: stretch; /* ยืดกล่องให้สูงเต็มบรรทัด */
+  gap: 100px;
+  padding: 50px;
+  width: 100%;
+  height: 100%; /* เต็มพื้นที่ container ตามที่ต้องการ */
+  background-color: #000;
+  box-sizing: border-box;
+}
+
+/* กล่องแต่ละใบ */
+.card3 {
+  flex: 1 1 calc(33.33% - 40px); /* แบ่ง 3 ช่องต่อแถว */
+  max-width: 500px;
+  min-width: 150px;
+  height: calc((85vh - 80px) / 2); /* ถ้ามี 2 แถว → แบ่งความสูงครึ่งหนึ่ง */
+  background-color: #fffefe;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  box-shadow: 0 0 30px 5px rgba(255, 255, 255, 0.2);
+  perspective: 1000px;
+  transition: all 0.6s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.card3:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 50px 15px rgba(255, 255, 255, 0.3);
+}
+
+.card3 svg {
+  width: 48px;
+  fill: #333;
+  transition: all 0.6s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.card3:hover svg {
+  scale: 0;
+}
+
+/* ด้านในของกล่อง */
+.card3__content {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  padding: 20px;
+  box-sizing: border-box;
+  background-color: #f2f2f2;
+  transform: rotateX(-90deg);
+  transform-origin: bottom;
+  transition: all 0.6s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.card3:hover .card3__content {
+  transform: rotateX(0deg);
+}
+
+.card3__title {
+  margin: 0;
+  font-size: 20px;
+  color: #000000;
+  font-weight: 700;
+
+}
+
+.card3__description {
+  margin: 10px 0 0;
+  font-size: 15px;
+  color: #000000;
+  line-height: 1.4;
+}
+
+.container6{
+     width: 100%; 
+    height: 15vh; 
+    border-top: 1px solid white;
+    overflow: hidden;
+    background-color: black;
+}
+
+.container7{
+     width: 100%; 
+    height: 150vh; 
+    overflow: hidden;
+    background-color: black;
+}
+
+.footerBottom{
+  background-color: #313131;
+  padding: 20px;
+  text-align: center;
+  height: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.footerBottom p{
+  color: white;
+}
+
